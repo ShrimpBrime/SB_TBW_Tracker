@@ -1,0 +1,48 @@
+SB TBW TRACKER - CONTENTS AND START ORDER
+Version 0.15 Preview
+
+KEEP THESE FILES TOGETHER IN THE EXTRACTED FOLDER
+
+1. Run_SB_TBW_Tracker.cmd
+   Start here. Double-click this file to launch SB TBW Tracker without leaving a PowerShell window visible on the taskbar.
+
+2. Run_SB_TBW_Tracker.vbs
+   Hidden launcher handoff used automatically by the CMD file. Keep it beside the CMD and PS1 files.
+
+3. SB_TBW_Tracker.ps1
+   Main application code. The CMD launcher calls this file automatically. Do not move it away from the launcher.
+
+4. assets\SB_TBW_Tracker.ico
+   ShrimpBrime TBW application and taskbar icon.
+
+5. assets\chiller_cube.png
+   Image displayed in the About window.
+
+6. README.txt
+   Complete purpose, usage, accuracy, compatibility, privacy, and testing information.
+
+NORMAL TEST ORDER
+
+1. Extract the entire ZIP to a normal folder.
+2. Double-click Run_SB_TBW_Tracker.cmd.
+3. Select the physical drive or drives to track.
+4. Press TRACK, or press TRACK on an individual drive card.
+5. Run Samsung Magician, CrystalDiskMark, or another external workload.
+6. Return to SB TBW Tracker and press STOP ALL, or stop individual cards independently.
+7. Review WRITTEN on each drive card and on the final combined card. READ is informational only.
+8. Optionally press SAVE LOG to create a CSV or text report.
+9. APP SCREENSHOT and DESKTOP SCREENSHOT save timestamped PNG files directly to the Windows Desktop.
+10. Press REFRESH TBW after the benchmark to reread cumulative NVMe lifetime writes and report the increase since the prior refresh.
+
+COLUMN NOTE
+- DRIVE LIFE TBW is the supported NVMe drive's cumulative SMART lifetime-written value.
+- SESSION WRITTEN is only the data observed while that drive's tracker is active.
+- N/A means the device did not expose a usable standardized lifetime counter.
+
+MULTI-DRIVE NOTE
+The app dynamically creates one card per detected physical drive. There is no fixed software limit on the number of drive cards. If more cards exist than fit across the window, place the pointer over the card row and use the mouse wheel to move horizontally. The final card always shows the combined total for drives participating in the current session.
+
+COMPACT VIEW
+Use HIDE DRIVES to collapse the drive-selection table after selecting drives. The main window can be resized, and the session cards automatically resize to the available width. Use SHOW DRIVES to restore the table.
+
+Do not run the application from inside the ZIP preview window. Extract every file first so the application can find its assets.
