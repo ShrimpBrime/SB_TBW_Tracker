@@ -67,6 +67,11 @@ Copyright © 2026 Jon Bauer / ShrimpBrime™. All rights reserved.
 
 Source code is provided for inspection and educational review. No license is granted for redistribution, modification, republishing, or commercial use unless expressly authorized by the copyright holder.
 
+## Related tools
+
+- [SB SSD Temps](https://github.com/ShrimpBrime/SB-SSD-Temps-Releases) — SSD and NVMe temperatures, thermal history, and live read/write activity.
+- [SB Pulse Drive](https://github.com/ShrimpBrime/SB_Pulse_Drive) — Windows storage throughput benchmarking.
+
 ## Support development
 
 If you find this tool useful, you can [make an optional donation via PayPal](https://paypal.me/ShrimpBrime) to support continued development across the ShrimpBrime app fleet.
