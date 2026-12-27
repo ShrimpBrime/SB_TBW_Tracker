@@ -66,3 +66,7 @@ Report problems with the Windows version, drive model, screenshots, and a descri
 Copyright © 2026 Jon Bauer / ShrimpBrime™. All rights reserved.
 
 Source code is provided for inspection and educational review. No license is granted for redistribution, modification, republishing, or commercial use unless expressly authorized by the copyright holder.
+
+## Support development
+
+If you find this tool useful, you can [make an optional donation via PayPal](https://paypal.me/ShrimpBrime) to support continued development across the ShrimpBrime app fleet.
